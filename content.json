@@ -433,7 +433,7 @@
         {
           "type": "button",
           "text": "گالری تصاویر هواپیما",
-          "href": "files/picture.zip",
+          "href": "//pages/files/picture.zip",
           "style": "ghost"
         }
       ]
